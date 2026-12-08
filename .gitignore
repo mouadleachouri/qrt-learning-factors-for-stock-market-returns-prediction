@@ -1,0 +1,9 @@
+# Challenge data and submissions (download the data from the challenge page), joblib cache, challenge material
+data/
+cache/
+material/
+.claude/
+
+.venv/
+__pycache__/
+.ipynb_checkpoints/
